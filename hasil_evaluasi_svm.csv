@@ -1,2 +1,2 @@
-﻿accuracy,precision_macro,recall_macro,f1_macro,cv_f1_macro_mean,cv_f1_macro_std,train_data,test_data,total_data
-1.0,1.0,1.0,1.0,1.0,0.0,400,100,500
+﻿accuracy,precision_macro,recall_macro,f1_macro,jumlah_data,data_latih,data_uji,cv_f1_macro_mean_train,cv_f1_macro_std_train
+1.0,1.0,1.0,1.0,500,400,100,1.0,0.0
