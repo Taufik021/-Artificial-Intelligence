@@ -1,0 +1,6 @@
+sumber,jumlah,jenis_tanggal,tanggal_pengambilan,tanggal_artikel
+Detik,100,data_valid,2026-11-27,beragam/tidak dicatat secara lengkap pada dataset
+CNBC Indonesia,84,data_valid,2026-11-27,beragam/tidak dicatat secara lengkap pada dataset
+ANTARA,48,data_valid,2026-11-27,beragam/tidak dicatat secara lengkap pada dataset
+CNA Indonesia,18,data_valid,2026-11-27,beragam/tidak dicatat secara lengkap pada dataset
+TurnBackHoax.id,250,data_hoaks,2026-11-27,beragam dan tersedia pada sebagian data artikel

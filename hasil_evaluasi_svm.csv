@@ -1,0 +1,2 @@
+﻿accuracy,precision_macro,recall_macro,f1_macro,cv_f1_macro_mean,cv_f1_macro_std,train_data,test_data,total_data
+1.0,1.0,1.0,1.0,1.0,0.0,400,100,500
